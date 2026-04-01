@@ -1,0 +1,65 @@
+# ------------------------------
+# Python cache / build artifacts
+# ------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ------------------------------
+# Virtual environments / local IDE
+# ------------------------------
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+.idea/
+
+# ------------------------------
+# OS / misc
+# ------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ------------------------------
+# Local models and training outputs
+# ------------------------------
+models/
+checkpoints/
+
+# ------------------------------
+# Local vector database / retrieval cache
+# ------------------------------
+rag_db/
+
+# ------------------------------
+# TTS binary and local tools
+# ------------------------------
+tools/
+
+# ------------------------------
+# Evaluation outputs (keep scripts, ignore results)
+# ------------------------------
+eval/results/
+eval/results_*/
+
+# ------------------------------
+# Runtime / temp outputs
+# ------------------------------
+*.log
+*.tmp
+*.wav
+*.mp3
+
+# ------------------------------
+# Generated reports (optional local docs)
+# ------------------------------
+LORA_IMPLEMENTATION_REPORT.txt

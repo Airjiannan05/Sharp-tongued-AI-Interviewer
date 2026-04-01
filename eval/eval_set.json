@@ -1,0 +1,42 @@
+[
+  {
+    "id": "q1",
+    "prompt": "Candidate says: We used LoRA because full fine-tuning was expensive. Ask the next interview question to test true understanding."
+  },
+  {
+    "id": "q2",
+    "prompt": "Candidate says: Attention is just weighted sum. Ask a deeper follow-up that checks math and engineering trade-offs."
+  },
+  {
+    "id": "q3",
+    "prompt": "Candidate says: KV cache improves latency. Ask a question that probes memory cost and failure modes."
+  },
+  {
+    "id": "q4",
+    "prompt": "Candidate says: We did DPO and got better outputs. Ask a follow-up that checks if they understand preference data quality and reward hacking risks."
+  },
+  {
+    "id": "q5",
+    "prompt": "Candidate says: We quantized to 4-bit for deployment. Ask a pointed question about accuracy regression and evaluation design."
+  },
+  {
+    "id": "q6",
+    "prompt": "Candidate says: I know RAG well. Ask a rigorous question that forces discussion of retrieval recall, chunking strategy, and hallucination control."
+  },
+  {
+    "id": "q7",
+    "prompt": "Candidate says: We use gradient accumulation to fit GPU memory. Ask a follow-up question about optimizer dynamics and effective batch size pitfalls."
+  },
+  {
+    "id": "q8",
+    "prompt": "Candidate says: We used RLHF before. Ask a deep comparison question between RLHF and DPO with concrete failure cases."
+  },
+  {
+    "id": "q9",
+    "prompt": "Candidate says: Flash attention speeds things up. Ask a hard question covering IO awareness, sequence length scaling, and hardware constraints."
+  },
+  {
+    "id": "q10",
+    "prompt": "Candidate says: Our model works well in demos. Ask a skeptical follow-up that demands robust offline eval evidence and edge-case analysis."
+  }
+]
